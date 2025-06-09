@@ -1,5 +1,3 @@
-# GuideOS
-
 ![Logo](https://github.com/GuideOS/.github/blob/main/guideos-finale-logo-schriftzug-weiss.png)
 
 **GuideOS** ist eine Debian-basierte Linux-Distribution, die durch gemeinschaftliche Entscheidungen im [Linux Guides Forum](https://forum.linuxguides.de/) entwickelt wird. Unser Ziel ist es nicht, die nächste "große" Distribution zu werden, sondern ein spannendes Experiment und Gemeinschaftsprojekt zu schaffen, bei dem die Community bestimmt, wie die Distribution aussehen und funktionieren soll.
