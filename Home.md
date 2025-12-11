@@ -27,3 +27,7 @@
 ## Ist GuideOS Kostenfrei?
 
 GuideOS ist kein kommerzielles System und alle dort aktuell zur Verfügung gestellten Tools unter dem Namen GuideOS sind kostenfrei. Unser Ziel ist es auch, so weit es geht, die Softwarelösungen, die wir über unsere GUI PRIMO anbieten, so auszuwählen, dass das System auch zukünftig kostenfrei bleibt. 
+
+## Wo bekomme ich zu GuideOS Informationen?
+
+Wir stellen alle Informationen rund um GuideOS auf der [Homepage](https://guideos.de/) und hier um Github zur Verfügung. Wir nutzen aktuell auch [ein Bereich in einem Forum](https://forum.linuxguides.de/index.php?board/47-guideos/) um mit User in Kontakt zu treten und geben dort auch Hilfestellungen.
