@@ -24,3 +24,6 @@
 - **Teste mit uns:** Hilf bei der Qualitätssicherung, indem du Betaversionen testest und Fehler meldest.
 - **Entwickle mit:** Wenn du Kenntnisse im Bereich der Entwicklung hast, bist du herzlich eingeladen, zur technischen Umsetzung beizutragen.
 
+## Ist GuideOS Kostenfrei?
+
+GuideOS ist kein kommerzielles System und alle dort aktuell zur Verfügung gestellten Tools unter dem Namen GuideOS sind kostenfrei. Unser Ziel ist es auch, so weit es geht, die Softwarelösungen, die wir über unsere GUI PRIMO anbieten, so auszuwählen, dass das System auch zukünftig kostenfrei bleibt. 
