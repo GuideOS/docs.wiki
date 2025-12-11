@@ -31,3 +31,7 @@ GuideOS ist kein kommerzielles System und alle dort aktuell zur Verfügung geste
 ## Wo bekomme ich zu GuideOS Informationen?
 
 Wir stellen alle Informationen rund um GuideOS auf der [Homepage](https://guideos.de/) und hier um Github zur Verfügung. Wir nutzen aktuell auch [ein Bereich in einem Forum](https://forum.linuxguides.de/index.php?board/47-guideos/) um mit User in Kontakt zu treten und geben dort auch Hilfestellungen.
+
+### Wo und wie kann ich mich mit den anderen Usern austauschen?
+
+Der Austausch mit anderen Usern erfolgt aktuell über das gerade [angesprochene Forum](https://forum.linuxguides.de/index.php?board/47-guideos/), man kann aber auch über [unsere Homepage](https://guideos.de/) mit dem Team von GuideOS Kontakt aufnehmen.
