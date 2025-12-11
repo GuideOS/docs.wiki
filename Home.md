@@ -40,4 +40,7 @@ Der Austausch mit anderen Usern erfolgt aktuell über das gerade [angesprochene 
 
 Unterstützung bekommt man aktuell auch über das [Forum](https://forum.linuxguides.de/index.php?board/47-guideos/). Und man kann auch direkt über das GuideOS System Fehler melden. Es gibt auch eine [FAQ Seite](https://guideos.de/faq/) zu GuideOS.
 
+## Wer steckt hinter GuideOS, das Core–Team
+
+Hinter GuideOS stecken aktuell 7 User aus dem Forum. Da sich da immer etwas ändern kann lohnt sich ein Besuch auf der [Team Seite](https://guideos.de/das-team/). Jeder von uns bringt seine Stärken ein und weil es für alle ein Hobby ist, lernen auch wir Tag für Tag dazu.
 
